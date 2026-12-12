@@ -52,7 +52,7 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 - Dampfgarer auf **Niederdampf, 175 °C** vorheizen.
 
 ### 5. 🧀 Einschichten & überbacken
-- Auflaufform mit Butter einfetten.
+- Eine **flache, breite Auflaufform** wählen (Füllhöhe max. ca. 4–5 cm – bei Bedarf auf zwei Formen verteilen) und mit Butter einfetten.
 - Die Masse in die Form geben und glatt streichen.
 - Grana und Gratinkäse darüberstreuen.
 - ⏱️ Ca. **45 Minuten** überbacken, bis die Oberfläche goldbraun ist und die Kartoffeln weich sind.
@@ -63,6 +63,7 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 
 - 🥛 Die Flüssigkeit muss das Gemüse **nicht ganz bedecken** – ideal steht sie knapp unter der obersten Schicht. Die Scheiben in der Form leicht andrücken, dann reichen ca. 600 ml.
 - 🪶 Der Schluck Milch macht das Gratin leichter als reine Sahne – 750 ml Sahne waren zu viel und zu schwer.
+- 📐 **Flache Form verwenden:** In einer hohen Form (7–8 cm Füllhöhe) kann die Flüssigkeit kaum verdampfen und das Gratin bleibt auch nach 45 Minuten sehr flüssig. Glasformen leiten die Wärme zudem langsamer – lieber breit und flach als hoch.
 - 🍽️ Nach dem Backen **10–15 Minuten ruhen lassen** – die Kartoffelstärke bindet die Sauce nach.
 
 ### 🛟 Zu viel Flüssigkeit? So rettest du's
