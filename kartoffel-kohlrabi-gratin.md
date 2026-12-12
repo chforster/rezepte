@@ -6,7 +6,7 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 
 👥 **Menge:** 6 Personen
 ⏱️ **Backzeit:** ca. 1 Stunde (45 Min. Niederdampf + 15 Min. Umluft)
-💨 **Zubereitung:** Dampfgarer – Niederdampf 170 °C, dann Umluft 190 °C
+💨 **Zubereitung:** Dampfgarer – Niederdampf 175 °C, dann Umluft 190 °C
 
 ---
 
@@ -50,13 +50,13 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 - ♨️ **Wichtig:** Die Masse am Herd **einmal aufkochen lassen** und unter Rühren kurz köcheln. So kommt sie mit hoher Basistemperatur in den Ofen und die Kartoffelstärke beginnt bereits, die Sauce zu binden.
 
 ### 4. 🌡️ Dampfgarer vorheizen
-- Dampfgarer auf **Niederdampf, 170 °C** vorheizen.
+- Dampfgarer auf **Niederdampf, 175 °C** vorheizen.
 
 ### 5. 🧀 Einschichten & überbacken
 - Eine **flache, breite Auflaufform** wählen (Füllhöhe max. ca. 4–5 cm – bei Bedarf auf zwei Formen verteilen) und mit Butter einfetten.
 - Die Masse in die Form geben und glatt streichen.
 - Grana und Gratinkäse darüberstreuen.
-- 💨 **45 Minuten** bei Niederdampf, 170 °C garen.
+- 💨 **45 Minuten** bei Niederdampf, 175 °C garen.
 - 🔥 Dann auf **Umluft, 190 °C** umstellen und weitere **15 Minuten** überbacken, bis die Oberfläche goldbraun ist und die Kartoffeln weich sind.
 - 🌡️ Fertig, wenn ein Messer in der Mitte ohne Widerstand durchgleitet (Kerntemperatur ca. 90–95 °C).
 - ⏳ Vor dem Anschneiden **10–15 Minuten ruhen lassen**.
