@@ -21,7 +21,8 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 
 ### Sauce
 - 🧈 Butter bzw. Butterschmalz zum Anschwitzen
-- 🥛 750 ml Sahne
+- 🥛 500 ml Sahne
+- 🥛 ca. 100 ml Milch (ein Schluck – in Summe ca. 600 ml Flüssigkeit)
 - 🧂 Salz
 - ⚫ Pfeffer
 - 🌰 Muskat
@@ -41,7 +42,7 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 
 ### 2. 🍳 Sauce ansetzen
 - Zwiebel, Porree und Knoblauch in Butter bzw. Butterschmalz **glasig** werden lassen.
-- 🥛 Mit **750 ml Sahne** aufgießen, mit Salz, Pfeffer und Muskat würzen.
+- 🥛 Mit **500 ml Sahne** und einem **Schluck Milch** (ca. 100 ml) aufgießen, mit Salz, Pfeffer und Muskat würzen.
 - ♨️ Etwas **einreduzieren** lassen.
 
 ### 3. 🥔 Gemüse untermischen
@@ -60,7 +61,8 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 
 ## 💡 Tipps
 
-- 🥛 Die Sahne muss das Gemüse **nicht ganz bedecken** – ideal steht sie knapp unter der obersten Schicht. 500 ml reichen für diese Menge nicht, 750 ml passen.
+- 🥛 Die Flüssigkeit muss das Gemüse **nicht ganz bedecken** – ideal steht sie knapp unter der obersten Schicht. Die Scheiben in der Form leicht andrücken, dann reichen ca. 600 ml.
+- 🪶 Der Schluck Milch macht das Gratin leichter als reine Sahne – 750 ml Sahne waren zu viel und zu schwer.
 - 🍽️ Nach dem Backen **10–15 Minuten ruhen lassen** – die Kartoffelstärke bindet die Sauce nach.
 
 ### 🛟 Zu viel Flüssigkeit? So rettest du's
