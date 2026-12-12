@@ -4,6 +4,7 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 
 ---
 
+👥 **Menge:** 6 Personen
 ⏱️ **Backzeit:** ca. 45 Minuten
 💨 **Zubereitung:** Dampfgarer – Niederdampf, 175 °C
 
@@ -27,8 +28,8 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 
 ### Zum Überbacken
 - 🧈 Butter für die Form
-- 🧀 Grana Padano, gerieben
-- 🧀 Gratinkäse, gerieben
+- 🧀 Grana Padano, gerieben – nach Belieben
+- 🧀 Gratinkäse, gerieben – nach Belieben (Käse kann man nie zu viel drübergeben 😉)
 
 ---
 
@@ -54,3 +55,16 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 - Die Masse in die Form geben und glatt streichen.
 - Grana und Gratinkäse darüberstreuen.
 - ⏱️ Ca. **45 Minuten** überbacken, bis die Oberfläche goldbraun ist und die Kartoffeln weich sind.
+
+---
+
+## 💡 Tipps
+
+- 🥛 Die Sahne muss das Gemüse **nicht ganz bedecken** – ideal steht sie knapp unter der obersten Schicht. 500 ml reichen für diese Menge nicht, 750 ml passen.
+- 🍽️ Nach dem Backen **10–15 Minuten ruhen lassen** – die Kartoffelstärke bindet die Sauce nach.
+
+### 🛟 Zu viel Flüssigkeit? So rettest du's
+- ⏳ **Ruhen lassen:** Oft ist das Problem nach 10–15 Minuten von selbst gelöst.
+- 🔥 **Offen weiterbacken:** Weitere 10–15 Minuten bei ca. 180–200 °C **ohne Dampf** (Heißluft) backen, damit Flüssigkeit verdampft. Wird der Käse zu dunkel, locker mit Alufolie abdecken.
+- 🥄 **Abschöpfen:** Bei deutlich zu viel Sauce vorsichtig am Rand etwas abschöpfen – schmeckt super als Sauce zu Fleisch.
+- 🧀 **Binden:** Noch eine Handvoll Käse unterheben bzw. obendrauf – Käse bindet zusätzlich.
