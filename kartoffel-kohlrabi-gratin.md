@@ -5,8 +5,8 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 ---
 
 👥 **Menge:** 6 Personen
-⏱️ **Backzeit:** ca. 45 Minuten
-💨 **Zubereitung:** Dampfgarer – Niederdampf, 175 °C
+⏱️ **Backzeit:** ca. 1 Stunde (45 Min. Niederdampf + 15 Min. Umluft)
+💨 **Zubereitung:** Dampfgarer – Niederdampf 170 °C, dann Umluft 190 °C
 
 ---
 
@@ -45,17 +45,21 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 - 🥛 Mit **500 ml Sahne** und einem **Schluck Milch** (ca. 100 ml) aufgießen, mit Salz, Pfeffer und Muskat würzen.
 - ♨️ Etwas **einreduzieren** lassen.
 
-### 3. 🥔 Gemüse untermischen
+### 3. 🥔 Gemüse untermischen & aufkochen
 - Kartoffel- und Kohlrabischeiben zur Sauce geben und gut vermengen.
+- ♨️ **Wichtig:** Die Masse am Herd **einmal aufkochen lassen** und unter Rühren kurz köcheln. So kommt sie mit hoher Basistemperatur in den Ofen und die Kartoffelstärke beginnt bereits, die Sauce zu binden.
 
 ### 4. 🌡️ Dampfgarer vorheizen
-- Dampfgarer auf **Niederdampf, 175 °C** vorheizen.
+- Dampfgarer auf **Niederdampf, 170 °C** vorheizen.
 
 ### 5. 🧀 Einschichten & überbacken
 - Eine **flache, breite Auflaufform** wählen (Füllhöhe max. ca. 4–5 cm – bei Bedarf auf zwei Formen verteilen) und mit Butter einfetten.
 - Die Masse in die Form geben und glatt streichen.
 - Grana und Gratinkäse darüberstreuen.
-- ⏱️ Ca. **45 Minuten** überbacken, bis die Oberfläche goldbraun ist und die Kartoffeln weich sind.
+- 💨 **45 Minuten** bei Niederdampf, 170 °C garen.
+- 🔥 Dann auf **Umluft, 190 °C** umstellen und weitere **15 Minuten** überbacken, bis die Oberfläche goldbraun ist und die Kartoffeln weich sind.
+- 🌡️ Fertig, wenn ein Messer in der Mitte ohne Widerstand durchgleitet (Kerntemperatur ca. 90–95 °C).
+- ⏳ Vor dem Anschneiden **10–15 Minuten ruhen lassen**.
 
 ---
 
@@ -63,7 +67,8 @@ Cremiges Gratin aus hauchdünnen Kartoffel- und Kohlrabischeiben in würziger Kn
 
 - 🥛 Die Flüssigkeit muss das Gemüse **nicht ganz bedecken** – ideal steht sie knapp unter der obersten Schicht. Die Scheiben in der Form leicht andrücken, dann reichen ca. 600 ml.
 - 🪶 Der Schluck Milch macht das Gratin leichter als reine Sahne – 750 ml Sahne waren zu viel und zu schwer.
-- 📐 **Flache Form verwenden:** In einer hohen Form (7–8 cm Füllhöhe) kann die Flüssigkeit kaum verdampfen und das Gratin bleibt auch nach 45 Minuten sehr flüssig. Glasformen leiten die Wärme zudem langsamer – lieber breit und flach als hoch.
+- 📐 **Flache Form verwenden:** In einer hohen Form (7–8 cm Füllhöhe) kann die Flüssigkeit kaum verdampfen und das Gratin bleibt lange sehr flüssig. Glasformen leiten die Wärme zudem langsamer – lieber breit und flach als hoch.
+- ♨️ **Masse vorher aufkochen:** Ohne Aufkochen am Herd braucht das Gratin deutlich länger, bis es in der Mitte heiß ist, und bleibt eher suppig.
 - 🍽️ Nach dem Backen **10–15 Minuten ruhen lassen** – die Kartoffelstärke bindet die Sauce nach.
 
 ### 🛟 Zu viel Flüssigkeit? So rettest du's
