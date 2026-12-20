@@ -1,21 +1,21 @@
-# 🥐 Flaumige österreichische Buchteln
+# 🥐 Flaumige österreichische Buchteln mit Marillenmarmelade
 
-Außen goldbraun, innen wunderbar weich und flaumig – und die einzelnen Buchteln lassen sich leicht auseinanderziehen. Gefüllt mit Marillenmarmelade oder Powidl. 🍑
+Außen goldbraun, innen wunderbar weich und flaumig – und beim Auseinanderziehen schön weich. Gefüllt mit fester Marillenmarmelade. 🍑
 
 ---
 
 🍽️ **Menge:** ca. 12–14 Buchteln
-📐 **Backform:** ca. 30 × 20 cm
-🥣 **Küchenmaschine:** KitchenAid mit 5-qt-Schüssel und Knethaken
-🔥 **Backen:** 180 °C Ober-/Unterhitze, ca. 25–30 Minuten
+📐 **Backform:** Glas-Auflaufform, ca. 30 × 20 cm, 5–6 cm hoch
+🥣 **Küchenmaschine:** KitchenAid mit 5-qt-Rührschüssel und Knethaken
+🔥 **Backofen:** AEG BS7900T SteamPro – 180 °C Ober-/Unterhitze, 0 % Dampf, ca. 25–30 Minuten
 
 ---
 
 ## 🛒 Zutaten
 
-### Germteig
+### Für den Germteig
 - 🌾 500 g glattes Weizenmehl (W480)
-- 🍞 25 g frischer Germ
+- 🍞 25 g frischer Germ (ca. ½ Würfel)
 - 🥛 225–250 ml Milch
 - 🧈 80 g Butter
 - 🍬 80 g Zucker
@@ -24,77 +24,109 @@ Außen goldbraun, innen wunderbar weich und flaumig – und die einzelnen Buchte
 - 🍋 Abrieb einer halben Bio-Zitrone
 - 🌼 1 TL Vanillezucker
 
-### Füllung und Form
-- 🍑 Marillenmarmelade oder Powidl
-- 🧈 ca. 50 g Butter, zerlassen
+### Für die Füllung und Form
+- 🍑 Ca. 150–200 g feste Marillenmarmelade
+- 🧈 Ca. 50 g Butter, zerlassen
 - ❄️ Staubzucker zum Bestreuen
 
 ---
 
 ## 👨‍🍳 Zubereitung
 
-### 1. 🫧 Dampfl ansetzen
+### 1. 🫧 Dampfl vorbereiten
 
-Direkt in der KitchenAid-5-qt-Rührschüssel:
+Das Dampfl direkt in der KitchenAid-5-qt-Rührschüssel ansetzen.
 
-1. 🥛 **100 ml lauwarme Milch** (ca. 30 °C) hineingeben.
+1. 🥛 **100 ml lauwarme Milch** (ca. 30 °C) in die Schüssel geben.
 2. 🍞 **25 g frischen Germ** hineinbröseln.
 3. 🍬 **1 EL** vom Zucker dazugeben.
 4. 🌾 **2–3 EL** vom Mehl einrühren.
 5. 🥄 Mit einem Löffel zu einem dickflüssigen Brei verrühren.
-6. ⏳ Abdecken und **15–20 Minuten** an einem warmen Ort gehen lassen.
+6. ⏳ Zugedeckt **15–20 Minuten** an einem warmen Ort gehen lassen.
 
 ✅ Das Dampfl sollte deutlich schaumig aufgehen und Bläschen bilden.
 
-### 2. 🥣 Germteig kneten – KitchenAid
+### 2. 🥣 Germteig mit der KitchenAid kneten
 
 Die restlichen Zutaten direkt zum Dampfl in dieselbe Schüssel geben:
 
-1. 🌾 Restliches Mehl
-2. 🥛 Restliche Milch (125–150 ml)
-3. 🍬 Restlichen Zucker
-4. 🥚 1 ganzes Ei
-5. 🧂 Salz, Vanillezucker und Zitronenschale
+- 🌾 Restliches Mehl
+- 🥛 Restliche Milch (125–150 ml)
+- 🍬 Restlichen Zucker
+- 🥚 1 ganzes Ei
+- 🧂 Salz
+- 🌼 Vanillezucker
+- 🍋 Zitronenabrieb
 
 **⚙️ KitchenAid-Einstellung:**
-- 🪝 Knethaken einsetzen.
-- 1️⃣ **Stufe 1** für ca. **2 Minuten** zum Vermischen.
-- 🧈 Anschließend die Butter langsam einarbeiten – Butter vorher schmelzen und auf **ca. 30–35 °C** abkühlen lassen.
-- 2️⃣ Danach auf **Stufe 2** weitere **6–8 Minuten** kneten.
+1. 🪝 Knethaken einsetzen.
+2. 1️⃣ Auf **Stufe 1** etwa **2 Minuten** vermischen.
+3. 🧈 Butter (80 g) langsam schmelzen und auf **ca. 30–35 °C** abkühlen lassen.
+4. 💧 Die flüssige Butter **langsam** zum Teig geben.
+5. 2️⃣ Auf **Stufe 2** weitere **6–8 Minuten** kneten.
 
 ✅ Der Teig soll glatt, weich und geschmeidig sein und sich weitgehend vom Schüsselrand lösen.
-💧 Falls er zu fest ist, etwas Milch ergänzen.
+🥛 Falls er zu fest ist, etwas Milch ergänzen.
 
 ### 3. ⏳ Erste Gehzeit
-- Teig in der Rührschüssel lassen.
+- Teig in der KitchenAid-Schüssel lassen.
 - 🧺 Mit einem sauberen Küchentuch oder Deckel abdecken.
-- Ca. **60 Minuten** an einem warmen, zugfreien Ort gehen lassen.
-- 📈 Der Teig sollte sein Volumen ungefähr **verdoppeln**.
+- 🌡️ Bei **ca. 23 °C** in der Küche gehen lassen.
+- ⏱️ Richtwert: **75–90 Minuten**.
 
-### 4. 🤲 Buchteln formen
-1. Teig auf einer leicht bemehlten Arbeitsfläche ca. **1–1,5 cm dick** ausrollen.
-2. ✂️ In **12–14 Stücke** teilen.
-3. Jedes Stück etwas flach drücken.
-4. 🍑 Jeweils **einen Teelöffel** Marillenmarmelade in die Mitte geben.
-5. Teig sorgfältig verschließen und zu einer Kugel formen.
+📈 Der Teig sollte sein Volumen ungefähr **verdoppeln**. Nicht ausschließlich nach der Uhr gehen.
 
-### 5. 🧈 In die Backform setzen
-1. Backform (ca. 30 × 20 cm) mit Butter ausstreichen.
-2. Jede Buchtel rundherum in **zerlassene Butter** tauchen.
-3. ⬇️ Mit der **Naht nach unten** nebeneinander in die Form setzen.
-4. ⏳ Zugedeckt nochmals **25–35 Minuten** gehen lassen, bis die Buchteln sichtbar aufgegangen sind und sich berühren.
+### 4. 🤲 Buchteln formen und füllen
+1. Arbeitsfläche leicht bemehlen.
+2. 📏 Teig ca. **1–1,5 cm dick** ausrollen.
+3. ✂️ In **12–14 gleich große Stücke** teilen.
+4. Jedes Stück etwas flach drücken.
+5. 🍑 **Einen gestrichenen Teelöffel** feste Marillenmarmelade in die Mitte geben.
+6. Teig sorgfältig verschließen und zu einer Kugel formen.
 
-### 6. 🔥 Backen
-- 🌡️ Backofen auf **180 °C Ober-/Unterhitze** vorheizen.
-- Mittlere Schiene.
-- ⏱️ Ca. **25–30 Minuten** goldbraun backen.
-- 🛡️ Bei zu schneller Bräunung locker mit Alufolie abdecken.
+⚠️ **Wichtig:** Die Nähte gut zusammendrücken, damit beim Backen keine Marmelade austritt.
+
+### 5. 🧈 Buchteln in die Glasform setzen
+1. Glas-Auflaufform (ca. 30 × 20 cm) mit Butter ausstreichen.
+2. Ca. **50 g Butter** schmelzen.
+3. Jede Buchtel rundherum **dünn** in die zerlassene Butter tauchen.
+4. ⬇️ Mit der **Naht nach unten** nebeneinander in die Form setzen.
+5. ⏳ Zugedeckt nochmals ca. **25–35 Minuten** gehen lassen.
+
+✅ Die Buchteln sollten sichtbar aufgehen und sich gegenseitig berühren.
+
+### 6. 🔥 Backen im AEG BS7900T
+
+**⚙️ Einstellung:**
+- 🔥 Beheizungsart: **Ober-/Unterhitze**
+- 🌡️ Temperatur: **180 °C**
+- 💨 Dampf: **0 %**
+- 📶 Einschub: **mittlere Schiene**
+- ⏱️ Backzeit: **ca. 25–30 Minuten**
+
+✅ Die Buchteln sollen eine schöne goldbraune Oberfläche bekommen.
+🛡️ Bei zu schneller Bräunung locker mit Alufolie abdecken.
+
+ℹ️ **Hinweis:** Die Glasform braucht etwas länger zum Aufheizen als eine Metallform. Deshalb gegen Ende auf die tatsächliche Bräunung achten.
 
 ### 7. 🍽️ Servieren
 - Kurz abkühlen lassen.
 - ❄️ Mit Staubzucker bestreuen.
-- 😋 Am besten noch **lauwarm** genießen.
+- 😋 Am besten noch **lauwarm** servieren.
 
 ---
 
-✨ **Das Ziel:** Außen goldbraun, innen wunderbar weich und flaumig – und die einzelnen Buchteln sollen sich leicht auseinanderziehen lassen.
+## 💡 Die wichtigsten Erfolgsfaktoren
+
+- 🍞 25 g Germ reichen für 500 g Mehl vollkommen aus.
+- 🥣 Dampfl direkt in der KitchenAid-Schüssel ansetzen.
+- 🧈 Butter erst nach dem ersten Vermischen der Zutaten einarbeiten.
+- ⚙️ KitchenAid beim Kneten **maximal auf Stufe 2**.
+- ⏳ Erste Gehzeit bei 23 °C: ungefähr **75–90 Minuten**.
+- ⏳ Zweite Gehzeit nach dem Formen: **25–35 Minuten**.
+- 🧈 Buchteln rundherum **dünn** mit Butter überziehen.
+- 💨 **Keine zusätzliche Dampfzugabe** beim Backen.
+
+---
+
+✨ **Das gewünschte Ergebnis:** Außen goldbraun, innen wunderbar weich und flaumig. Die Buchteln sollen sich leicht voneinander lösen und beim Auseinanderziehen schön weich sein.
