@@ -7,7 +7,7 @@ Außen goldbraun, innen wunderbar weich und flaumig – und beim Auseinanderzieh
 🍽️ **Menge:** ca. 12–14 Buchteln
 📐 **Backform:** Glas-Auflaufform, ca. 30 × 20 cm, 5–6 cm hoch
 🥣 **Küchenmaschine:** KitchenAid mit 5-qt-Rührschüssel und Knethaken
-🔥 **Backofen:** AEG BS7900T SteamPro – 170 °C Umluft, 0 % Dampf, ca. 28–30 Minuten
+🔥 **Backofen:** AEG BS7900T SteamPro – Pizzastufe 170 °C, 0 % Dampf, untere Schiene, ca. 35–40 Minuten
 
 ---
 
@@ -98,17 +98,17 @@ Die restlichen Zutaten direkt zum Dampfl in dieselbe Schüssel geben:
 ### 6. 🔥 Backen im AEG BS7900T
 
 **⚙️ Einstellung:**
-- 🔥 Beheizungsart: **Umluft**
+- 🔥 Beheizungsart: **Pizzastufe** (Umluft + Unterhitze) – alternativ Ober-/Unterhitze 180 °C
 - 🌡️ Temperatur: **170 °C**
 - 💨 Dampf: **0 %**
-- 📶 Einschub: **mittlere Schiene**
-- ⏱️ Backzeit: **ca. 28–30 Minuten**
+- 📶 Einschub: **untere Schiene**
+- ⏱️ Backzeit: **ca. 35–40 Minuten**
 
 ✅ Die Buchteln sollen eine schöne goldbraune Oberfläche bekommen.
-🛡️ Nach **ca. 20 Minuten** sind sie oben meist schon goldbraun – dann locker mit Alufolie abdecken und fertig backen.
-🌡️ **Garprobe** an einer Buchtel in der Mitte: Kerntemperatur ca. 93–96 °C bzw. die Kontaktstelle zu den Nachbarn ist beim leichten Auseinanderziehen nicht mehr klebrig.
+🛡️ Werden sie oben zu dunkel: Alufolie **fest um den Glasrand drücken** – locker aufgelegt bläst die Umluft sie weg.
+🌡️ **Garprobe ist Pflicht** – an einer Buchtel in der Mitte, möglichst **tief unten** gemessen: Kerntemperatur ca. **93–96 °C**. Die Bräune oben allein täuscht – die Unterseite braucht deutlich länger.
 
-ℹ️ **Hinweis:** Glas leitet die Wärme schlechter als Metall. Umluft verteilt die Hitze gleichmäßiger um die Form, sodass auch Seiten und Boden schön durchbacken – durch das Glas lässt sich die Bräunung gut kontrollieren.
+ℹ️ **Hinweis:** Glas leitet die Wärme schlecht, und in der hohen Form muss die Hitze weit bis zum Boden. Mit Umluft allein auf der mittleren Schiene war die Oberseite nach 25–30 Minuten fertig, die Unterseite aber noch teigig und speckig. Deshalb Hitze von unten (Pizzastufe), untere Schiene und längere Backzeit. Eine **Metallform** statt Glas ist die zuverlässigste Alternative.
 
 ### 7. 🍽️ Servieren
 - Kurz abkühlen lassen.
@@ -126,8 +126,9 @@ Die restlichen Zutaten direkt zum Dampfl in dieselbe Schüssel geben:
 - ⏳ Erste Gehzeit bei 23 °C: ungefähr **75–90 Minuten**.
 - ⏳ Zweite Gehzeit nach dem Formen: **25–35 Minuten**.
 - 🧈 Buchteln rundherum **dünn** mit Butter überziehen.
-- 🔥 **170 °C Umluft** statt Ober-/Unterhitze – backt in der Glasform gleichmäßiger durch.
-- 🛡️ Nach ca. 20 Minuten mit Alufolie abdecken.
+- 🔥 **Pizzastufe 170 °C, untere Schiene, 35–40 Minuten** – die Glasform braucht Hitze von unten.
+- 🌡️ **Kerntemperatur prüfen** (93–96 °C unten in einer mittleren Buchtel) – nicht nach der Farbe gehen.
+- 🛡️ Alufolie nur **fest um den Rand gedrückt** – sonst bläst sie die Umluft weg.
 - 💨 **Keine zusätzliche Dampfzugabe** beim Backen.
 
 ---
